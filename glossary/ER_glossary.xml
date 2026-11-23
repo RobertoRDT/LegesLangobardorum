@@ -202,16 +202,16 @@
       -->
 
       <!-- ########################### -->
-      <!-- ########  ANSTALIN  ######## -->
+      <!-- ########  ANSTALLIN  ######## -->
       <!-- ########################### -->
       
-      <entry xml:id="anstalin">
+      <entry xml:id="anstallin">
         
         <!-- ########  Il lemma  ######## -->
         
         <form type="lemma">
           <!-- in caso di forme regolarizzate alternative indicare con type="main" quella accettata per il glossario (normalmente coincide con l'xml:id comunque) -->
-          <orth>anstalin</orth>
+          <orth>anstallin</orth>
         </form>
 
           <!-- Per le informazioni grammaticali varie forme possibili:
@@ -271,7 +271,7 @@
         <!-- La forma del lemma -->
 
         <form>
-          <orth>anstalin</orth>
+          <orth>anstallin</orth>
           <gramGrp>
             <case value="nominative"/>
             <number value="singular"/>
@@ -320,9 +320,9 @@
           <cit type="inflected">
             <!-- Nella versione finale target punta al testo critico, ovviamente a una forma flessa in questo caso  -->
             <!-- Marcare nel testo anche term e gloss? -->
-            <quote>Si quis contra inimicús pugnando collegam suum dimiserit aut astalin fecerit, id est si eum diceperit
+            <quote>Si quis contra inimicus pugnando collegam suum dimiserit aut astalin fecerit, id est si eum diceperit
               et cum eum non laboraverit, animae suae incurrat periculum.</quote>
-            <ref target="#ER_term_anstalin_07">ER 7</ref>
+            <ref target="#ER_term_anstallin_07">ER 7</ref>
           </cit>
           <!-- 
             - inserire anche tutti i riferimenti alla forma del lemma nei vari testimoni??? 
@@ -330,7 +330,7 @@
           -->
           <cit type="witness">
             <quote>id est si eum diceperit et cum eum non laboraverit</quote>
-            <ref target="#CV188_term_anstalin_07">MS 2</ref>
+            <ref target="#CV188_term_anstallin_07">MS 2</ref>
           </cit>
         </form>
 
@@ -497,7 +497,6 @@
       
         <entry xml:id="andegauuerc">
           <form type="lemma">
-            <!-- in caso di forme regolarizzate alternative indicare con type="main" quella accettata per il glossario (normalmente coincide con l'xml:id comunque) -->
             <orth resp="#Onesti" type="main">andegauuerc</orth>
             <orth resp="#Azzara2005">handegawerc</orth>
           </form>
@@ -507,19 +506,41 @@
             <gen value="neuter"/>
             <iType type="theme" value="-a"/>
           </gramGrp>
-
-          <cit type="main">
-            <quote>Et si casu faciente sine heredes mortuus fuerit et antea iudicaverit se vivo res suas proprias, id
-              est handegawerc et harigawerc, secundum legem langobardorum, habeat, cui donaverit.</quote>
-            <ref target="#ER_p_225">ER 225</ref>
-          </cit>
+        	
+        	<form>
+        		<orth>andegauuerc</orth>
+        		<gramGrp>
+        			<case value="nominative"/>
+        			<number resp="#Onesti1999">Non è chiaro se il termine sia al singolare o al plurale.</number>
+        		</gramGrp>
+        		<cit type="lemma">
+        			<quote>Et si casu faciente sine heredes mortuus fuerit, et antea iudicaverit se vivo res suas proprias, id
+        				est handegawere et arigawere, secundum legem Langobardorum, habeat cui donaverit.</quote>
+        			<ref target="#ER_term_andegauuerc_225" resp="#Bluhme1868">ER 225</ref>
+        		</cit>
+        		<cit type="witness">
+        			<quote>et casu faciente sine heredes mortuus fuerit et antea iudicauerit si uiuo res suas proprias id e<ex>st</ex> andegawerc et harigawerc secundum legem langobardorum habeat cui donauerit</quote>
+        			<ref>MS 1</ref>
+        			<quote>et si casu faciente sine heredes mortuus fuerit et antea iudicauerit se viuo res suas proprias id est handegawerc et harigawerc secundum legem langobardorum habeat cui donauerit</quote>
+        			<ref>MS 2</ref>
+        			<quote>et si casu facientes sine h<ex>ere</ex>d<ex>es</ex> mortuus fuerit et ante iudicauerit se uiuo res suas proprias id est andicawerc et aricawerc secundum legem langobardoru<ex>m</ex> habeat cui donauerit</quote>
+        			<ref>MS 3</ref>
+        			<quote>et si causa facientem sine heredes mortuus fuerit et ante iudicauerit se uiuo res suas proprias id est andecaur et aricauerc se<ex>cun</ex>d<ex>u</ex>m legem langobardorum habeat cui donauerit</quote>
+        			<ref>MS 5</ref>
+        		</cit>
+        	</form>
+        	
+        	<!-- DAI GLOSSARI -->
+        	<cit type="other">
+        		<quote></quote>
+        		<ref></ref>
+        	</cit>
 
           <form type="variants">
-            <orth>andegauuerc<ref>MSS 1, 6, 8, 10</ref></orth>
+          	<orth>andegauuerc<ref target="#CS730_term_handegawerc_231">MSS 1, 6, 8, 10</ref></orth>
             <orth>andegauuere<ref>MS 9</ref></orth>
             <orth>andegauuero<ref>MS 12</ref></orth>
-            <orth>andecauuerc<ref>MS 2, 3, 11</ref></orth>
-            <orth>andecaauuerc<ref>MS 2, 3, 11</ref></orth>
+            <orth>andecauerc<ref>MS 2, 3, 11</ref></orth>
             <orth>andecaaurc<ref>MS 5</ref></orth>
             <orth>andegauerc<ref>Gloss. Cav.</ref></orth>
             <orth>andecauerc<ref>Gloss. Matr.</ref></orth>
